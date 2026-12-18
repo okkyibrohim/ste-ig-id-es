@@ -30,3 +30,9 @@ We evaluated each model on the test set at the phrase level. Strict matching req
 | indobert-large-p2 | 0.2749 | 0.7285 |
 
 indobert-large-p2 achieved the best strict and soft F1. Predictions and confusion matrices are in [final_evaluation/](final_evaluation/).
+
+## Citation
+The code and the data in this repository can be used for free, but if you want to publish a paper/publication using this code/data, please cite this publication:
+**Muhammad Okky Ibrohim, Christofer Octovianto, Indra Budi, Naufal Zafran Fadil, Muhamad Hakim Nizami, and Arya Lesmana. 2026. Extraction of Sentiment Phrases Related to Environmental Sustainability Topics on Indonesian Instagram. (In the review process at [ACM Transactions on Asian and Low-Resource Language Information Processing (ACM TALLIP)](https://dl.acm.org/toc/tallip/justaccepted)).** 
+## License
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
