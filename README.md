@@ -4,7 +4,7 @@
 
 The [dataset](dataset/) contains 5,000 Indonesian Instagram posts on environmental topics. Usernames and mentions are masked.
 
-Three annotators marked sentiment phrases in each post as Exp_Positive or Exp_Negative. We measured agreement with Fleiss' kappa after converting each annotator's phrases into one label per post. The mean κ of 0.5743 indicates moderate agreement under [Landis and Koch (1977)](https://pubmed.ncbi.nlm.nih.gov/843571/).
+Three annotators marked sentiment phrases in each post as Exp_Positive or Exp_Negative. We measured inter-annotator agreement at the token level with pairwise Cohen's kappa. The κ was 0.292 for annotators 1 and 2, 0.254 for annotators 1 and 3, and 0.422 for annotators 2 and 3, with an average of 0.322. Under [Landis and Koch (1977)](https://pubmed.ncbi.nlm.nih.gov/843571/), the average indicates fair agreement, so the aggregated labels carry substantial annotation uncertainty.
 
 The [final labels](dataset/final_aggregated/) were aggregated by token-level majority vote. Tokens where all three annotators disagreed were labeled O. The data was split into 3,200 training, 800 validation, and 1,000 test posts.
 
