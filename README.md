@@ -44,6 +44,20 @@ We evaluated each model on the test set at the phrase level. Strict matching req
 
 indobert-large-p2 achieved the best macro F1. Predictions and confusion matrices are in [final_evaluation/](final_evaluation/).
 
+## Development Environment
+
+All experiments ran on Kaggle notebooks with one NVIDIA Tesla T4 GPU with 16 GB of memory, using Python 3.13. The main libraries are listed below, and the full list of pinned versions is in [requirements.txt](requirements.txt).
+
+| Library | Version | Purpose |
+| --- | --- | --- |
+| Simple Transformers | 0.70.8 | Access and fine-tune the IndoBERT models |
+| Transformers | 5.16.1 | Model and tokenizer backend for Simple Transformers |
+| PyTorch | 2.11 | Deep learning backend |
+| Pandas | 2.3.3 | Data handling in JSON and Excel formats |
+| NumPy | 2.1.3 | Matrix and array processing |
+| Scikit-learn | 1.6.1 | Per-label and macro evaluation metrics |
+| Matplotlib | 3.10.0 | Visualization of evaluation results |
+
 ## Citation
 The code and the data in this repository can be used for free, but if you want to publish a paper/publication using this code/data, please cite this publication:
 **Muhammad Okky Ibrohim, Christofer Octovianto, Indra Budi, Naufal Zafran Fadil, Muhamad Hakim Nizami, and Arya Lesmana. 2026. Extraction of Sentiment Phrases Related to Environmental Sustainability Topics on Indonesian Instagram. (In the review process at [ACM Transactions on Asian and Low-Resource Language Information Processing (ACM TALLIP)](https://dl.acm.org/toc/tallip/justaccepted)).** 
